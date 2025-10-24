@@ -67,6 +67,7 @@ const Head = () => {
           <input
             type="text"
             className="w-1/2 border border-gray-400 p-1.5 px-3.5 rounded-l-full focus:border-blue-500 focus:outline-none focus:border-2"
+            placeholder="What do you want to search?"
             value={searchQuery}
             onChange={(e) => {
               setSearchQuery(e.target.value);
