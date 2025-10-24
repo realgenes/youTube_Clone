@@ -74,8 +74,8 @@ const Head = () => {
             onFocus={() => setShowSuggestions(true)} // Show suggestions on focus
             onBlur={() => setTimeout(() => setShowSuggestions(false), 100)} // Hide suggestions on blur with a delay
           />
-          <button className="border border-gray-400 p-1.5 rounded-r-full bg-gray-300">
-            Search
+          <button className="border border-gray-400 p-1.5 px-2 rounded-r-full bg-gray-300 cursor-pointer hover:bg-blue-400 focus:bg-blue-400 focus:outline-none">
+            🔍
           </button>
         </div>
 
